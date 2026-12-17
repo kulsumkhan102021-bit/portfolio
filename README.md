@@ -2,7 +2,7 @@
 
 My personal website: who I am, my projects and how to contact me.
 
-Live: https://your-username.github.io/portfolio/
+Live: https://kulsumkhan102021-bit.github.io/portfolio/
 
 ## Built with
 
